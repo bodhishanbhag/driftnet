@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "pipeline_version": "0.1.0+git.c12f8db",
-  "build_run_id": "gh-47703439721-1",
+  "build_run_id": "gh-47794946363-1",
   "object_id": "obj-sv-2025w182b-l1686-n029-c01",
   "classification": "unmatched",
   "label_plain": "Unexplained",
@@ -1365,45 +1365,45 @@
     "definition": "Rule-based ranking score in [0, 1]: motion_consistency x snr x (1 - artifact_likelihood). It orders candidates for review. It is not a probability."
   },
   "anomaly": {
-    "score": 0.511,
-    "rank": 542,
-    "n_ranked": 4760,
+    "score": 0.495,
+    "rank": 557,
+    "n_ranked": 4818,
     "reason_plain": "Moving 5.8× slower than the median of the objects we have tracked",
     "features": [
       {
         "name": "log_rate",
         "label": "motion rate",
         "value": 0.6833,
-        "median": 1.4489,
+        "median": 1.4486,
         "z": -3.16
       },
       {
         "name": "cross_ecliptic",
         "label": "motion across the ecliptic",
         "value": 0.5669,
-        "median": 0.1384,
-        "z": 3.01
+        "median": 0.1389,
+        "z": 3.0
       },
       {
         "name": "abs_ecl_lat",
         "label": "distance from the ecliptic",
         "value": 2.9958,
-        "median": 1.6608,
-        "z": 1.05
+        "median": 1.6714,
+        "z": 1.04
       },
       {
         "name": "log_helio_au",
         "label": "distance from the Sun",
         "value": 0.3614,
-        "median": 0.3908,
+        "median": 0.391,
         "z": -0.32
       },
       {
         "name": "colour",
         "label": "infrared colour (0.75-2.5 µm)",
         "value": -0.8872,
-        "median": -0.3584,
-        "z": -0.86
+        "median": -0.3606,
+        "z": -0.85
       }
     ],
     "method": "isolation_forest_v1",
