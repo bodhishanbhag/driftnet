@@ -1,0 +1,3206 @@
+{
+  "schema_version": "1.2",
+  "pipeline_version": "0.1.0+git.d4d4a61",
+  "build_run_id": "gh-50126670051-1",
+  "field_id": "sv-2026w012a-l1917-s010",
+  "name": "Survey tile in Virgo",
+  "blurb": "A 0.3 degree patch 1.0 degrees south of the ecliptic in Virgo, imaged by SPHEREx 21 times in 6 visits over 64 hours. Picked automatically by the survey because it was imaged often enough to follow a moving object.",
+  "summary_plain": "42 SPHEREx images of this patch taken over 2.6 days starting 2026-01-01, at wavelengths from 1.12 to 4.72 µm. The pipeline found 1 moving object.",
+  "center": {
+    "ra_deg": 190.41516,
+    "dec_deg": -5.52153
+  },
+  "ecliptic_lat_deg": -0.957,
+  "size_deg": {
+    "width": 0.3,
+    "height": 0.3
+  },
+  "thumbnail_url": "/data/fields/sv-2026w012a-l1917-s010/thumb.webp",
+  "data_release": "QR2",
+  "origin": "run",
+  "generated_utc": "2026-12-17T19:19:39Z",
+  "wcs": {
+    "projection": "TAN",
+    "crval": [
+      190.41516,
+      -5.52153
+    ],
+    "crpix": [
+      88.5,
+      88.5
+    ],
+    "cdelt_arcsec": 6.15,
+    "width_px": 176,
+    "height_px": 176,
+    "rotation_deg": 0.0
+  },
+  "stretch": {
+    "type": "asinh",
+    "min": -0.06649,
+    "max": 1.64488,
+    "softening": 0.02,
+    "units": "MJy/sr",
+    "zodi_subtracted": true
+  },
+  "epochs": [
+    {
+      "epoch_id": "e01",
+      "obs_id": "2026W01_2A_0091_1",
+      "time_utc": "2026-01-01T22:10:43.347Z",
+      "mjd": 61041.9241128,
+      "time_start_utc": "2026-01-01T22:09:45.788Z",
+      "time_end_utc": "2026-01-01T22:11:40.906Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.2548,
+      "bandwidth_um": 0.0301,
+      "wavelength_um_range": [
+        1.2244,
+        1.2862
+      ],
+      "band_index": 22,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e01.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_1D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_1",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_1D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1797,
+            2040,
+            1244,
+            1525
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0074,
+      "n_detections": 334,
+      "spacecraft_geocentric_km": [
+        -6926.147,
+        -1165.103,
+        5.228
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_1D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_1",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_1D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1797,
+          2040,
+          1244,
+          1525
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e02",
+      "obs_id": "2026W01_2A_0091_1",
+      "time_utc": "2026-01-01T22:10:43.347Z",
+      "mjd": 61041.9241128,
+      "time_start_utc": "2026-01-01T22:09:45.788Z",
+      "time_end_utc": "2026-01-01T22:11:40.906Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.0033,
+      "bandwidth_um": 0.0366,
+      "wavelength_um_range": [
+        3.9671,
+        4.0397
+      ],
+      "band_index": 73,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e02.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_1D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_1",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_1D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1800,
+            2040,
+            1229,
+            1510
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0043,
+      "n_detections": 126,
+      "spacecraft_geocentric_km": [
+        -6926.147,
+        -1165.103,
+        5.228
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_1D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_1",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_1D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1800,
+          2040,
+          1229,
+          1510
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e03",
+      "obs_id": "2026W01_2A_0091_2",
+      "time_utc": "2026-01-01T22:12:52.278Z",
+      "mjd": 61041.9256051,
+      "time_start_utc": "2026-01-01T22:11:54.719Z",
+      "time_end_utc": "2026-01-01T22:13:49.837Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.2846,
+      "bandwidth_um": 0.0309,
+      "wavelength_um_range": [
+        1.2534,
+        1.3166
+      ],
+      "band_index": 23,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e03.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_2D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_2",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_2D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1796,
+            2040,
+            1128,
+            1410
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0025,
+      "n_detections": 336,
+      "spacecraft_geocentric_km": [
+        -6880.942,
+        -1023.041,
+        957.895
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_2D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_2",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_2D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1796,
+          2040,
+          1128,
+          1410
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e04",
+      "obs_id": "2026W01_2A_0091_2",
+      "time_utc": "2026-01-01T22:12:52.278Z",
+      "mjd": 61041.9256051,
+      "time_start_utc": "2026-01-01T22:11:54.719Z",
+      "time_end_utc": "2026-01-01T22:13:49.837Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.0379,
+      "bandwidth_um": 0.0368,
+      "wavelength_um_range": [
+        4.0015,
+        4.0747
+      ],
+      "band_index": 74,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e04.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_2D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_2",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_2D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1798,
+            2040,
+            1114,
+            1395
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0029,
+      "n_detections": 123,
+      "spacecraft_geocentric_km": [
+        -6880.942,
+        -1023.041,
+        957.895
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_2D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_2",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_2D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1798,
+          2040,
+          1114,
+          1395
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e05",
+      "obs_id": "2026W01_2A_0091_3",
+      "time_utc": "2026-01-01T22:15:01.209Z",
+      "mjd": 61041.9270973,
+      "time_start_utc": "2026-01-01T22:14:03.650Z",
+      "time_end_utc": "2026-01-01T22:15:58.768Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.3152,
+      "bandwidth_um": 0.0315,
+      "wavelength_um_range": [
+        1.2832,
+        1.3474
+      ],
+      "band_index": 24,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e05.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_3D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_3",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_3D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1795,
+            2040,
+            1013,
+            1295
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.003,
+      "n_detections": 334,
+      "spacecraft_geocentric_km": [
+        -6704.142,
+        -860.358,
+        1899.701
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_3D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_3",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_3D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1795,
+          2040,
+          1013,
+          1295
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e06",
+      "obs_id": "2026W01_2A_0091_3",
+      "time_utc": "2026-01-01T22:15:01.209Z",
+      "mjd": 61041.9270973,
+      "time_start_utc": "2026-01-01T22:14:03.650Z",
+      "time_end_utc": "2026-01-01T22:15:58.768Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.0729,
+      "bandwidth_um": 0.0367,
+      "wavelength_um_range": [
+        4.0362,
+        4.1098
+      ],
+      "band_index": 75,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e06.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_3D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_3",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_3D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1797,
+            2040,
+            998,
+            1280
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0032,
+      "n_detections": 124,
+      "spacecraft_geocentric_km": [
+        -6704.142,
+        -860.358,
+        1899.701
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_3D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_3",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_3D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1797,
+          2040,
+          998,
+          1280
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e07",
+      "obs_id": "2026W01_2A_0091_4",
+      "time_utc": "2026-01-01T22:17:10.140Z",
+      "mjd": 61041.9285896,
+      "time_start_utc": "2026-01-01T22:16:12.581Z",
+      "time_end_utc": "2026-01-01T22:18:07.699Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.346,
+      "bandwidth_um": 0.032,
+      "wavelength_um_range": [
+        1.3136,
+        1.3794
+      ],
+      "band_index": 25,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e07.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_4D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_4",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_4D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1794,
+            2040,
+            898,
+            1179
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0029,
+      "n_detections": 349,
+      "spacecraft_geocentric_km": [
+        -6398.952,
+        -681.202,
+        2805.028
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_4D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_4",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0091_4D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1794,
+          2040,
+          898,
+          1179
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e08",
+      "obs_id": "2026W01_2A_0091_4",
+      "time_utc": "2026-01-01T22:17:10.140Z",
+      "mjd": 61041.9285896,
+      "time_start_utc": "2026-01-01T22:16:12.581Z",
+      "time_end_utc": "2026-01-01T22:18:07.699Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.1081,
+      "bandwidth_um": 0.0365,
+      "wavelength_um_range": [
+        4.0713,
+        4.1454
+      ],
+      "band_index": 76,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e08.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0091_4D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0091_4",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_4D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1795,
+            2040,
+            883,
+            1165
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0034,
+      "n_detections": 116,
+      "spacecraft_geocentric_km": [
+        -6398.952,
+        -681.202,
+        2805.028
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0091_4D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0091_4",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0091_4D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1795,
+          2040,
+          883,
+          1165
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e09",
+      "obs_id": "2026W01_2A_0258_1",
+      "time_utc": "2026-01-02T17:46:46.875Z",
+      "mjd": 61042.7408203,
+      "time_start_utc": "2026-01-02T17:45:49.316Z",
+      "time_end_utc": "2026-01-02T17:47:44.434Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.1436,
+      "bandwidth_um": 0.0367,
+      "wavelength_um_range": [
+        4.1063,
+        4.1809
+      ],
+      "band_index": 77,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e09.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_1D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_1",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_1D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1793,
+            2040,
+            769,
+            1050
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0041,
+      "n_detections": 116,
+      "spacecraft_geocentric_km": [
+        -6831.056,
+        -1075.875,
+        1217.418
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_1D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_1",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_1D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1793,
+          2040,
+          769,
+          1050
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e10",
+      "obs_id": "2026W01_2A_0258_1",
+      "time_utc": "2026-01-02T17:46:46.876Z",
+      "mjd": 61042.7408203,
+      "time_start_utc": "2026-01-02T17:45:49.317Z",
+      "time_end_utc": "2026-01-02T17:47:44.435Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.3778,
+      "bandwidth_um": 0.0331,
+      "wavelength_um_range": [
+        1.3442,
+        1.4116
+      ],
+      "band_index": 26,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e10.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_1D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_1",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_1D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1793,
+            2040,
+            783,
+            1065
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0036,
+      "n_detections": 359,
+      "spacecraft_geocentric_km": [
+        -6831.056,
+        -1075.875,
+        1217.418
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_1D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_1",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_1D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1793,
+          2040,
+          783,
+          1065
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e11",
+      "obs_id": "2026W01_2A_0258_2",
+      "time_utc": "2026-01-02T17:48:55.806Z",
+      "mjd": 61042.7423126,
+      "time_start_utc": "2026-01-02T17:47:58.247Z",
+      "time_end_utc": "2026-01-02T17:49:53.365Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.1792,
+      "bandwidth_um": 0.0369,
+      "wavelength_um_range": [
+        4.1419,
+        4.2168
+      ],
+      "band_index": 78,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e11.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_2D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_2",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_2D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1792,
+            2040,
+            653,
+            935
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0037,
+      "n_detections": 125,
+      "spacecraft_geocentric_km": [
+        -6623.322,
+        -906.832,
+        2143.921
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_2D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_2",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_2D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1792,
+          2040,
+          653,
+          935
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e12",
+      "obs_id": "2026W01_2A_0258_2",
+      "time_utc": "2026-01-02T17:48:55.807Z",
+      "mjd": 61042.7423126,
+      "time_start_utc": "2026-01-02T17:47:58.248Z",
+      "time_end_utc": "2026-01-02T17:49:53.366Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.41,
+      "bandwidth_um": 0.0342,
+      "wavelength_um_range": [
+        1.3762,
+        1.4457
+      ],
+      "band_index": 27,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e12.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_2D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_2",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_2D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1791,
+            2040,
+            668,
+            949
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0032,
+      "n_detections": 358,
+      "spacecraft_geocentric_km": [
+        -6623.322,
+        -906.832,
+        2143.921
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_2D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_2",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_2D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1791,
+          2040,
+          668,
+          949
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e13",
+      "obs_id": "2026W01_2A_0258_3",
+      "time_utc": "2026-01-02T17:51:04.736Z",
+      "mjd": 61042.7438048,
+      "time_start_utc": "2026-01-02T17:50:07.177Z",
+      "time_end_utc": "2026-01-02T17:52:02.295Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.444,
+      "bandwidth_um": 0.0354,
+      "wavelength_um_range": [
+        1.4084,
+        1.4803
+      ],
+      "band_index": 28,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e13.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_3D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_3",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_3D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1790,
+            2040,
+            552,
+            834
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0066,
+      "n_detections": 351,
+      "spacecraft_geocentric_km": [
+        -6287.605,
+        -719.164,
+        3036.668
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_3D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_3",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_3D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1790,
+          2040,
+          552,
+          834
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e14",
+      "obs_id": "2026W01_2A_0258_3",
+      "time_utc": "2026-01-02T17:51:04.737Z",
+      "mjd": 61042.7438048,
+      "time_start_utc": "2026-01-02T17:50:07.178Z",
+      "time_end_utc": "2026-01-02T17:52:02.296Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.215,
+      "bandwidth_um": 0.037,
+      "wavelength_um_range": [
+        4.1776,
+        4.2529
+      ],
+      "band_index": 79,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e14.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_3D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_3",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_3D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1790,
+            2040,
+            538,
+            820
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0068,
+      "n_detections": 113,
+      "spacecraft_geocentric_km": [
+        -6287.605,
+        -719.164,
+        3036.668
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_3D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_3",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_3D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1790,
+          2040,
+          538,
+          820
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e15",
+      "obs_id": "2026W01_2A_0258_4",
+      "time_utc": "2026-01-02T17:53:13.669Z",
+      "mjd": 61042.7452971,
+      "time_start_utc": "2026-01-02T17:52:16.110Z",
+      "time_end_utc": "2026-01-02T17:54:11.228Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.4788,
+      "bandwidth_um": 0.0364,
+      "wavelength_um_range": [
+        1.4425,
+        1.5162
+      ],
+      "band_index": 29,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e15.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_4D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_4",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_4D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1789,
+            2040,
+            437,
+            719
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0036,
+      "n_detections": 375,
+      "spacecraft_geocentric_km": [
+        -5831.486,
+        -517.724,
+        3871.11
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_4D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_4",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0258_4D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1789,
+          2040,
+          437,
+          719
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e16",
+      "obs_id": "2026W01_2A_0258_4",
+      "time_utc": "2026-01-02T17:53:13.669Z",
+      "mjd": 61042.7452971,
+      "time_start_utc": "2026-01-02T17:52:16.110Z",
+      "time_end_utc": "2026-01-02T17:54:11.228Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.2513,
+      "bandwidth_um": 0.0371,
+      "wavelength_um_range": [
+        4.2135,
+        4.289
+      ],
+      "band_index": 80,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e16.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0258_4D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0258_4",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_4D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1788,
+            2040,
+            423,
+            705
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0044,
+      "n_detections": 115,
+      "spacecraft_geocentric_km": [
+        -5831.486,
+        -517.724,
+        3871.11
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0258_4D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0258_4",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0258_4D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1788,
+          2040,
+          423,
+          705
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e17",
+      "obs_id": "2026W01_2A_0505_1",
+      "time_utc": "2026-01-03T23:04:38.417Z",
+      "mjd": 61043.9615557,
+      "time_start_utc": "2026-01-03T23:03:40.858Z",
+      "time_end_utc": "2026-01-03T23:05:35.976Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.1164,
+      "bandwidth_um": 0.0264,
+      "wavelength_um_range": [
+        1.0966,
+        1.1437
+      ],
+      "band_index": 17,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e17.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_1D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_1",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_1D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1803,
+            2040,
+            1818,
+            2040
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0216,
+      "n_detections": 250,
+      "spacecraft_geocentric_km": [
+        -6883.249,
+        -1369.647,
+        262.326
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_1D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_1",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_1D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1803,
+          2040,
+          1818,
+          2040
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e18",
+      "obs_id": "2026W01_2A_0505_1",
+      "time_utc": "2026-01-03T23:04:38.417Z",
+      "mjd": 61043.9615557,
+      "time_start_utc": "2026-01-03T23:03:40.858Z",
+      "time_end_utc": "2026-01-03T23:05:35.976Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 3.8348,
+      "bandwidth_um": 0.0356,
+      "wavelength_um_range": [
+        3.8053,
+        3.8693
+      ],
+      "band_index": 68,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e18.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_1D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_1",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_1D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1809,
+            2040,
+            1802,
+            2040
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.003,
+      "n_detections": 119,
+      "spacecraft_geocentric_km": [
+        -6883.249,
+        -1369.647,
+        262.326
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_1D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_1",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_1D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1809,
+          2040,
+          1802,
+          2040
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e19",
+      "obs_id": "2026W01_2A_0505_2",
+      "time_utc": "2026-01-03T23:06:47.347Z",
+      "mjd": 61043.963048,
+      "time_start_utc": "2026-01-03T23:05:49.788Z",
+      "time_end_utc": "2026-01-03T23:07:44.906Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.1423,
+      "bandwidth_um": 0.0275,
+      "wavelength_um_range": [
+        1.1151,
+        1.1712
+      ],
+      "band_index": 18,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e19.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_2D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_2",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_2D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1802,
+            2040,
+            1703,
+            1984
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0045,
+      "n_detections": 322,
+      "spacecraft_geocentric_km": [
+        -6807.15,
+        -1218.258,
+        1219.316
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_2D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_2",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_2D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1802,
+          2040,
+          1703,
+          1984
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e20",
+      "obs_id": "2026W01_2A_0505_2",
+      "time_utc": "2026-01-03T23:06:47.348Z",
+      "mjd": 61043.963048,
+      "time_start_utc": "2026-01-03T23:05:49.789Z",
+      "time_end_utc": "2026-01-03T23:07:44.907Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 3.8674,
+      "bandwidth_um": 0.0356,
+      "wavelength_um_range": [
+        3.8329,
+        3.9028
+      ],
+      "band_index": 69,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e20.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_2D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_2",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_2D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1807,
+            2040,
+            1688,
+            1969
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0037,
+      "n_detections": 143,
+      "spacecraft_geocentric_km": [
+        -6807.15,
+        -1218.258,
+        1219.316
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_2D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_2",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_2D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1807,
+          2040,
+          1688,
+          1969
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e21",
+      "obs_id": "2026W01_2A_0505_3",
+      "time_utc": "2026-01-03T23:08:56.279Z",
+      "mjd": 61043.9645403,
+      "time_start_utc": "2026-01-03T23:07:58.720Z",
+      "time_end_utc": "2026-01-03T23:09:53.838Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.1697,
+      "bandwidth_um": 0.0282,
+      "wavelength_um_range": [
+        1.1408,
+        1.199
+      ],
+      "band_index": 19,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e21.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_3D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_3",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_3D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1801,
+            2040,
+            1588,
+            1869
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0023,
+      "n_detections": 326,
+      "spacecraft_geocentric_km": [
+        -6600.706,
+        -1043.545,
+        2152.895
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_3D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_3",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_3D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1801,
+          2040,
+          1588,
+          1869
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e22",
+      "obs_id": "2026W01_2A_0505_3",
+      "time_utc": "2026-01-03T23:08:56.279Z",
+      "mjd": 61043.9645403,
+      "time_start_utc": "2026-01-03T23:07:58.720Z",
+      "time_end_utc": "2026-01-03T23:09:53.838Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 3.901,
+      "bandwidth_um": 0.036,
+      "wavelength_um_range": [
+        3.8658,
+        3.9365
+      ],
+      "band_index": 70,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e22.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_3D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_3",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_3D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1805,
+            2040,
+            1573,
+            1854
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0027,
+      "n_detections": 136,
+      "spacecraft_geocentric_km": [
+        -6600.706,
+        -1043.545,
+        2152.895
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_3D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_3",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_3D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1805,
+          2040,
+          1573,
+          1854
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e23",
+      "obs_id": "2026W01_2A_0505_4",
+      "time_utc": "2026-01-03T23:11:05.209Z",
+      "mjd": 61043.9660325,
+      "time_start_utc": "2026-01-03T23:10:07.650Z",
+      "time_end_utc": "2026-01-03T23:12:02.768Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.1975,
+      "bandwidth_um": 0.0289,
+      "wavelength_um_range": [
+        1.1683,
+        1.2275
+      ],
+      "band_index": 20,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e23.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_4D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_4",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_4D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1800,
+            2040,
+            1473,
+            1754
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0026,
+      "n_detections": 327,
+      "spacecraft_geocentric_km": [
+        -6267.868,
+        -848.852,
+        3045.139
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_4D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_4",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0505_4D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1800,
+          2040,
+          1473,
+          1754
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e24",
+      "obs_id": "2026W01_2A_0505_4",
+      "time_utc": "2026-01-03T23:11:05.209Z",
+      "mjd": 61043.9660325,
+      "time_start_utc": "2026-01-03T23:10:07.650Z",
+      "time_end_utc": "2026-01-03T23:12:02.768Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 3.9348,
+      "bandwidth_um": 0.0364,
+      "wavelength_um_range": [
+        3.8993,
+        3.9708
+      ],
+      "band_index": 71,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e24.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0505_4D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0505_4",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_4D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1804,
+            2040,
+            1458,
+            1739
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0048,
+      "n_detections": 136,
+      "spacecraft_geocentric_km": [
+        -6267.868,
+        -848.852,
+        3045.139
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0505_4D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0505_4",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0505_4D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1804,
+          2040,
+          1458,
+          1739
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e25",
+      "obs_id": "2026W01_2A_0519_1",
+      "time_utc": "2026-01-04T00:38:54.488Z",
+      "mjd": 61044.0270195,
+      "time_start_utc": "2026-01-04T00:37:56.929Z",
+      "time_end_utc": "2026-01-04T00:39:52.046Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.5142,
+      "bandwidth_um": 0.0372,
+      "wavelength_um_range": [
+        1.4768,
+        1.5525
+      ],
+      "band_index": 30,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e25.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_1D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_1",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_1D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1788,
+            2040,
+            322,
+            604
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0034,
+      "n_detections": 374,
+      "spacecraft_geocentric_km": [
+        -6722.214,
+        -1567.387,
+        -1305.75
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_1D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_1",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_1D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1788,
+          2040,
+          322,
+          604
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e26",
+      "obs_id": "2026W01_2A_0519_1",
+      "time_utc": "2026-01-04T00:38:54.488Z",
+      "mjd": 61044.0270195,
+      "time_start_utc": "2026-01-04T00:37:56.929Z",
+      "time_end_utc": "2026-01-04T00:39:52.046Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.2871,
+      "bandwidth_um": 0.0374,
+      "wavelength_um_range": [
+        4.2493,
+        4.3253
+      ],
+      "band_index": 81,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e26.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_1D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_1",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_1D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1786,
+            2040,
+            308,
+            590
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0057,
+      "n_detections": 106,
+      "spacecraft_geocentric_km": [
+        -6722.214,
+        -1567.387,
+        -1305.75
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_1D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_1",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_1D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1786,
+          2040,
+          308,
+          590
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e27",
+      "obs_id": "2026W01_2A_0519_2",
+      "time_utc": "2026-01-04T00:41:03.419Z",
+      "mjd": 61044.0285118,
+      "time_start_utc": "2026-01-04T00:40:05.860Z",
+      "time_end_utc": "2026-01-04T00:42:00.978Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.5509,
+      "bandwidth_um": 0.0378,
+      "wavelength_um_range": [
+        1.5126,
+        1.5898
+      ],
+      "band_index": 31,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e27.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_2D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_2",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_2D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1786,
+            2040,
+            206,
+            489
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0024,
+      "n_detections": 398,
+      "spacecraft_geocentric_km": [
+        -6861.384,
+        -1460.337,
+        -350.137
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_2D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_2",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_2D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1786,
+          2040,
+          206,
+          489
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e28",
+      "obs_id": "2026W01_2A_0519_2",
+      "time_utc": "2026-01-04T00:41:03.419Z",
+      "mjd": 61044.0285118,
+      "time_start_utc": "2026-01-04T00:40:05.860Z",
+      "time_end_utc": "2026-01-04T00:42:00.978Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.3238,
+      "bandwidth_um": 0.0377,
+      "wavelength_um_range": [
+        4.2856,
+        4.3621
+      ],
+      "band_index": 82,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e28.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_2D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_2",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_2D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1784,
+            2040,
+            193,
+            475
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0059,
+      "n_detections": 109,
+      "spacecraft_geocentric_km": [
+        -6861.384,
+        -1460.337,
+        -350.137
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_2D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_2",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_2D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1784,
+          2040,
+          193,
+          475
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e29",
+      "obs_id": "2026W01_2A_0519_3",
+      "time_utc": "2026-01-04T00:43:12.350Z",
+      "mjd": 61044.030004,
+      "time_start_utc": "2026-01-04T00:42:14.791Z",
+      "time_end_utc": "2026-01-04T00:44:09.909Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.5882,
+      "bandwidth_um": 0.0383,
+      "wavelength_um_range": [
+        1.5492,
+        1.6276
+      ],
+      "band_index": 32,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e29.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_3D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_3",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_3D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1785,
+            2040,
+            91,
+            373
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0026,
+      "n_detections": 397,
+      "spacecraft_geocentric_km": [
+        -6869.254,
+        -1325.342,
+        612.192
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_3D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_3",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_3D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1785,
+          2040,
+          91,
+          373
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e30",
+      "obs_id": "2026W01_2A_0519_3",
+      "time_utc": "2026-01-04T00:43:12.350Z",
+      "mjd": 61044.030004,
+      "time_start_utc": "2026-01-04T00:42:14.791Z",
+      "time_end_utc": "2026-01-04T00:44:09.909Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.3604,
+      "bandwidth_um": 0.0381,
+      "wavelength_um_range": [
+        4.3221,
+        4.396
+      ],
+      "band_index": 83,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e30.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_3D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_3",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_3D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1782,
+            2040,
+            77,
+            360
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0152,
+      "n_detections": 101,
+      "spacecraft_geocentric_km": [
+        -6869.254,
+        -1325.342,
+        612.192
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_3D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_3",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_3D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1782,
+          2040,
+          77,
+          360
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e31",
+      "obs_id": "2026W01_2A_0519_4",
+      "time_utc": "2026-01-04T00:45:22.817Z",
+      "mjd": 61044.0315141,
+      "time_start_utc": "2026-01-04T00:44:25.258Z",
+      "time_end_utc": "2026-01-04T00:46:20.376Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.6259,
+      "bandwidth_um": 0.0389,
+      "wavelength_um_range": [
+        1.5864,
+        1.6655
+      ],
+      "band_index": 33,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e31.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_4D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_4",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_4D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1784,
+            2040,
+            0,
+            258
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0036,
+      "n_detections": 367,
+      "spacecraft_geocentric_km": [
+        -6742.646,
+        -1162.281,
+        1577.443
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_4D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_4",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0519_4D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1784,
+          2040,
+          0,
+          258
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e32",
+      "obs_id": "2026W01_2A_0519_4",
+      "time_utc": "2026-01-04T00:45:22.817Z",
+      "mjd": 61044.0315141,
+      "time_start_utc": "2026-01-04T00:44:25.258Z",
+      "time_end_utc": "2026-01-04T00:46:20.376Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 4.3956,
+      "bandwidth_um": 0.0381,
+      "wavelength_um_range": [
+        4.3588,
+        4.4261
+      ],
+      "band_index": 84,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e32.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0519_4D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0519_4",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_4D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1781,
+            2040,
+            0,
+            244
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0246,
+      "n_detections": 73,
+      "spacecraft_geocentric_km": [
+        -6742.646,
+        -1162.281,
+        1577.443
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0519_4D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0519_4",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0519_4D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1781,
+          2040,
+          0,
+          244
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e33",
+      "obs_id": "2026W01_2A_0583_1",
+      "time_utc": "2026-01-04T08:53:14.715Z",
+      "mjd": 61044.3703092,
+      "time_start_utc": "2026-01-04T08:52:17.156Z",
+      "time_end_utc": "2026-01-04T08:54:12.274Z",
+      "exposure_s": 113.583,
+      "detector": 3,
+      "bandpass": "SPHEREx-D3",
+      "wavelength_um_center": 1.8832,
+      "bandwidth_um": 0.0463,
+      "wavelength_um_range": [
+        1.8384,
+        1.9292
+      ],
+      "band_index": 40,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e33.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_1D3_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_1",
+          "planeid": null,
+          "detector": 3,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_1D3_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1481,
+            1759,
+            1158,
+            1442
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0038,
+      "n_detections": 457,
+      "spacecraft_geocentric_km": [
+        -6812.11,
+        -1282.26,
+        1123.142
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_1D3_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_1",
+        "planeid": null,
+        "detector": 3,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_1D3_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1481,
+          1759,
+          1158,
+          1442
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e34",
+      "obs_id": "2026W01_2A_0583_1",
+      "time_utc": "2026-01-04T08:53:14.715Z",
+      "mjd": 61044.3703092,
+      "time_start_utc": "2026-01-04T08:52:17.156Z",
+      "time_end_utc": "2026-01-04T08:54:12.274Z",
+      "exposure_s": 113.583,
+      "detector": 6,
+      "bandpass": "SPHEREx-D6",
+      "wavelength_um_center": 4.615,
+      "bandwidth_um": 0.037,
+      "wavelength_um_range": [
+        4.58,
+        4.6506
+      ],
+      "band_index": 91,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e34.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_1D6_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_1",
+          "planeid": null,
+          "detector": 6,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_1D6_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1480,
+            1758,
+            1145,
+            1429
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0051,
+      "n_detections": 88,
+      "spacecraft_geocentric_km": [
+        -6812.11,
+        -1282.26,
+        1123.142
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_1D6_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_1",
+        "planeid": null,
+        "detector": 6,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_1D6_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1480,
+          1758,
+          1145,
+          1429
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e35",
+      "obs_id": "2026W01_2A_0583_2",
+      "time_utc": "2026-01-04T08:55:23.646Z",
+      "mjd": 61044.3718015,
+      "time_start_utc": "2026-01-04T08:54:26.087Z",
+      "time_end_utc": "2026-01-04T08:56:21.205Z",
+      "exposure_s": 113.583,
+      "detector": 3,
+      "bandpass": "SPHEREx-D3",
+      "wavelength_um_center": 1.927,
+      "bandwidth_um": 0.047,
+      "wavelength_um_range": [
+        1.881,
+        1.9734
+      ],
+      "band_index": 41,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e35.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_2D3_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_2",
+          "planeid": null,
+          "detector": 3,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_2D3_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1481,
+            1759,
+            1044,
+            1328
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.004,
+      "n_detections": 458,
+      "spacecraft_geocentric_km": [
+        -6619.959,
+        -1108.393,
+        2059.906
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_2D3_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_2",
+        "planeid": null,
+        "detector": 3,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_2D3_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1481,
+          1759,
+          1044,
+          1328
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e36",
+      "obs_id": "2026W01_2A_0583_2",
+      "time_utc": "2026-01-04T08:55:23.646Z",
+      "mjd": 61044.3718015,
+      "time_start_utc": "2026-01-04T08:54:26.087Z",
+      "time_end_utc": "2026-01-04T08:56:21.205Z",
+      "exposure_s": 113.583,
+      "detector": 6,
+      "bandpass": "SPHEREx-D6",
+      "wavelength_um_center": 4.649,
+      "bandwidth_um": 0.0368,
+      "wavelength_um_range": [
+        4.6135,
+        4.6846
+      ],
+      "band_index": 92,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e36.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_2D6_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_2",
+          "planeid": null,
+          "detector": 6,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_2D6_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1480,
+            1758,
+            1031,
+            1315
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0052,
+      "n_detections": 84,
+      "spacecraft_geocentric_km": [
+        -6619.959,
+        -1108.393,
+        2059.906
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_2D6_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_2",
+        "planeid": null,
+        "detector": 6,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_2D6_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1480,
+          1758,
+          1031,
+          1315
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e37",
+      "obs_id": "2026W01_2A_0583_3",
+      "time_utc": "2026-01-04T08:57:34.111Z",
+      "mjd": 61044.3733115,
+      "time_start_utc": "2026-01-04T08:56:36.552Z",
+      "time_end_utc": "2026-01-04T08:58:31.670Z",
+      "exposure_s": 113.583,
+      "detector": 6,
+      "bandpass": "SPHEREx-D6",
+      "wavelength_um_center": 4.6828,
+      "bandwidth_um": 0.0365,
+      "wavelength_um_range": [
+        4.6472,
+        4.7187
+      ],
+      "band_index": 93,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e37.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_3D6_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_3",
+          "planeid": null,
+          "detector": 6,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_3D6_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1479,
+            1758,
+            916,
+            1200
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0039,
+      "n_detections": 86,
+      "spacecraft_geocentric_km": [
+        -6295.083,
+        -910.104,
+        2970.746
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_3D6_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_3",
+        "planeid": null,
+        "detector": 6,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_3D6_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1479,
+          1758,
+          916,
+          1200
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e38",
+      "obs_id": "2026W01_2A_0583_3",
+      "time_utc": "2026-01-04T08:57:34.112Z",
+      "mjd": 61044.3733115,
+      "time_start_utc": "2026-01-04T08:56:36.553Z",
+      "time_end_utc": "2026-01-04T08:58:31.671Z",
+      "exposure_s": 113.583,
+      "detector": 3,
+      "bandpass": "SPHEREx-D3",
+      "wavelength_um_center": 1.9712,
+      "bandwidth_um": 0.0479,
+      "wavelength_um_range": [
+        1.9248,
+        2.0192
+      ],
+      "band_index": 41,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e38.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_3D3_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_3",
+          "planeid": null,
+          "detector": 3,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_3D3_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1480,
+            1759,
+            929,
+            1213
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0047,
+      "n_detections": 478,
+      "spacecraft_geocentric_km": [
+        -6295.083,
+        -910.104,
+        2970.746
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_3D3_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_3",
+        "planeid": null,
+        "detector": 3,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_3D3_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1480,
+          1759,
+          929,
+          1213
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e39",
+      "obs_id": "2026W01_2A_0583_4",
+      "time_utc": "2026-01-04T08:59:43.042Z",
+      "mjd": 61044.3748037,
+      "time_start_utc": "2026-01-04T08:58:45.483Z",
+      "time_end_utc": "2026-01-04T09:00:40.601Z",
+      "exposure_s": 113.583,
+      "detector": 6,
+      "bandpass": "SPHEREx-D6",
+      "wavelength_um_center": 4.717,
+      "bandwidth_um": 0.0363,
+      "wavelength_um_range": [
+        4.6811,
+        4.7529
+      ],
+      "band_index": 94,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e39.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_4D6_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_4",
+          "planeid": null,
+          "detector": 6,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_4D6_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1479,
+            1757,
+            802,
+            1086
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0048,
+      "n_detections": 81,
+      "spacecraft_geocentric_km": [
+        -5853.713,
+        -697.291,
+        3810.182
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_4D6_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_4",
+        "planeid": null,
+        "detector": 6,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/6/level2_2026W01_2A_0583_4D6_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1479,
+          1757,
+          802,
+          1086
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e40",
+      "obs_id": "2026W01_2A_0583_4",
+      "time_utc": "2026-01-04T08:59:43.043Z",
+      "mjd": 61044.3748037,
+      "time_start_utc": "2026-01-04T08:58:45.484Z",
+      "time_end_utc": "2026-01-04T09:00:40.602Z",
+      "exposure_s": 113.583,
+      "detector": 3,
+      "bandpass": "SPHEREx-D3",
+      "wavelength_um_center": 2.0167,
+      "bandwidth_um": 0.0496,
+      "wavelength_um_range": [
+        1.9688,
+        2.0654
+      ],
+      "band_index": 42,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e40.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0583_4D3_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0583_4",
+          "planeid": null,
+          "detector": 3,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_4D3_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1480,
+            1759,
+            814,
+            1098
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0041,
+      "n_detections": 467,
+      "spacecraft_geocentric_km": [
+        -5853.713,
+        -697.291,
+        3810.182
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0583_4D3_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0583_4",
+        "planeid": null,
+        "detector": 3,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/3/level2_2026W01_2A_0583_4D3_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1480,
+          1759,
+          814,
+          1098
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e41",
+      "obs_id": "2026W01_2A_0621_1",
+      "time_utc": "2026-01-04T13:41:09.909Z",
+      "mjd": 61044.5702536,
+      "time_start_utc": "2026-01-04T13:40:12.350Z",
+      "time_end_utc": "2026-01-04T13:42:07.468Z",
+      "exposure_s": 113.583,
+      "detector": 2,
+      "bandpass": "SPHEREx-D2",
+      "wavelength_um_center": 1.2261,
+      "bandwidth_um": 0.0295,
+      "wavelength_um_range": [
+        1.1959,
+        1.2565
+      ],
+      "band_index": 21,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e41.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0621_1D2_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0621_1",
+          "planeid": null,
+          "detector": 2,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0621_1D2_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1799,
+            2040,
+            1358,
+            1639
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0035,
+      "n_detections": 338,
+      "spacecraft_geocentric_km": [
+        -6710.531,
+        -1628.558,
+        -1289.574
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0621_1D2_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0621_1",
+        "planeid": null,
+        "detector": 2,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/2/level2_2026W01_2A_0621_1D2_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1799,
+          2040,
+          1358,
+          1639
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    },
+    {
+      "epoch_id": "e42",
+      "obs_id": "2026W01_2A_0621_1",
+      "time_utc": "2026-01-04T13:41:09.909Z",
+      "mjd": 61044.5702536,
+      "time_start_utc": "2026-01-04T13:40:12.350Z",
+      "time_end_utc": "2026-01-04T13:42:07.468Z",
+      "exposure_s": 113.583,
+      "detector": 5,
+      "bandpass": "SPHEREx-D5",
+      "wavelength_um_center": 3.9688,
+      "bandwidth_um": 0.0364,
+      "wavelength_um_range": [
+        3.933,
+        4.0051
+      ],
+      "band_index": 72,
+      "image": {
+        "url": "/data/fields/sv-2026w012a-l1917-s010/e42.webp",
+        "width_px": 176,
+        "height_px": 176,
+        "format": "webp",
+        "source": {
+          "file": "level2_2026W01_2A_0621_1D5_spx_l2b-v23-2026-008.fits",
+          "obs_id": "2026W01_2A_0621_1",
+          "planeid": null,
+          "detector": 5,
+          "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0621_1D5_spx_l2b-v23-2026-008.fits",
+          "cutout_url": null,
+          "cutout_method": "s3_byte_range",
+          "cutout_region_pix": [
+            1802,
+            2040,
+            1343,
+            1625
+          ],
+          "data_release": "QR2",
+          "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+        }
+      },
+      "flagged_pixel_fraction": 0.0029,
+      "n_detections": 139,
+      "spacecraft_geocentric_km": [
+        -6710.531,
+        -1628.558,
+        -1289.574
+      ],
+      "source": {
+        "file": "level2_2026W01_2A_0621_1D5_spx_l2b-v23-2026-008.fits",
+        "obs_id": "2026W01_2A_0621_1",
+        "planeid": null,
+        "detector": 5,
+        "archive_url": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/qr2/level2/2026W01_2A/l2b-v23-2026-008/5/level2_2026W01_2A_0621_1D5_spx_l2b-v23-2026-008.fits",
+        "cutout_url": null,
+        "cutout_method": "s3_byte_range",
+        "cutout_region_pix": [
+          1802,
+          2040,
+          1343,
+          1625
+        ],
+        "data_release": "QR2",
+        "processing_note": "Zodiacal light model (ZODI) and residual background (2-D plus per-row) subtracted; pixels SPHEREx flags as unusable, and detector-edge rows with raised noise from edge glow, are filled from their neighbors (or set to the sky level) for display only and only inside the detector, while measurements use the masked data; pixels outside the detector are transparent; fixed asinh stretch shared by all images of the field; reprojected to the field grid"
+      }
+    }
+  ],
+  "blink_pairs": [
+    {
+      "epoch_id_a": "e18",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.609,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.03434,
+      "label_plain": "Different wavelengths (3.83 and 3.97 µm), 14.6 hours apart; the moving object shifts 360 arcsec: brightness changes are expected",
+      "displacement_arcsec": 359.8,
+      "default": true
+    },
+    {
+      "epoch_id_a": "e18",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.609,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.03092,
+      "label_plain": "Different wavelengths (3.83 and 1.23 µm), 14.6 hours apart; the moving object shifts 360 arcsec: brightness changes are expected",
+      "displacement_arcsec": 359.7,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e17",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.609,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.12184,
+      "label_plain": "Different wavelengths (1.12 and 3.97 µm), 14.6 hours apart; the moving object shifts 359 arcsec: brightness changes are expected",
+      "displacement_arcsec": 358.9,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e17",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.609,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.09366,
+      "label_plain": "Different wavelengths (1.12 and 1.23 µm), 14.6 hours apart; the moving object shifts 359 arcsec: brightness changes are expected",
+      "displacement_arcsec": 358.7,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e22",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.537,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.01723,
+      "label_plain": "Different wavelengths (3.90 and 3.97 µm), 14.5 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 357.5,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e20",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.573,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.02588,
+      "label_plain": "Different wavelengths (3.87 and 3.97 µm), 14.6 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 357.4,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e22",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.537,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.04344,
+      "label_plain": "Different wavelengths (3.90 and 1.23 µm), 14.5 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 357.3,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e20",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.573,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.03713,
+      "label_plain": "Different wavelengths (3.87 and 1.23 µm), 14.6 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 357.2,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e19",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.573,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.10602,
+      "label_plain": "Different wavelengths (1.14 and 3.97 µm), 14.6 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 356.8,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e19",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.573,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.07077,
+      "label_plain": "Different wavelengths (1.14 and 1.23 µm), 14.6 hours apart; the moving object shifts 357 arcsec: brightness changes are expected",
+      "displacement_arcsec": 356.6,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e21",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.537,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.08946,
+      "label_plain": "Different wavelengths (1.17 and 3.97 µm), 14.5 hours apart; the moving object shifts 356 arcsec: brightness changes are expected",
+      "displacement_arcsec": 355.6,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e21",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.537,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.04708,
+      "label_plain": "Different wavelengths (1.17 and 1.23 µm), 14.5 hours apart; the moving object shifts 355 arcsec: brightness changes are expected",
+      "displacement_arcsec": 355.4,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e24",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.501,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.0086,
+      "label_plain": "Different wavelengths (3.93 and 3.97 µm), 14.5 hours apart; the moving object shifts 355 arcsec: brightness changes are expected",
+      "displacement_arcsec": 355.4,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e24",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.501,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.0497,
+      "label_plain": "Different wavelengths (3.93 and 1.23 µm), 14.5 hours apart; the moving object shifts 355 arcsec: brightness changes are expected",
+      "displacement_arcsec": 355.2,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e23",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 14.501,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.07284,
+      "label_plain": "Different wavelengths (1.20 and 3.97 µm), 14.5 hours apart; the moving object shifts 355 arcsec: brightness changes are expected",
+      "displacement_arcsec": 355.0,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e23",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 14.501,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.0236,
+      "label_plain": "Different wavelengths (1.20 and 1.23 µm), 14.5 hours apart; the moving object shifts 355 arcsec: brightness changes are expected",
+      "displacement_arcsec": 354.8,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e25",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 13.038,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.89535,
+      "label_plain": "Different wavelengths (1.51 and 3.97 µm), 13.0 hours apart; the moving object shifts 320 arcsec: brightness changes are expected",
+      "displacement_arcsec": 320.2,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e25",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 13.038,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.21027,
+      "label_plain": "Different wavelengths (1.51 and 1.23 µm), 13.0 hours apart; the moving object shifts 320 arcsec: brightness changes are expected",
+      "displacement_arcsec": 320.0,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e28",
+      "epoch_id_b": "e42",
+      "time_separation_hours": 13.002,
+      "lambda_matched": false,
+      "delta_lambda_frac": 0.08562,
+      "label_plain": "Different wavelengths (4.32 and 3.97 µm), 13.0 hours apart; the moving object shifts 319 arcsec: brightness changes are expected",
+      "displacement_arcsec": 319.4,
+      "default": false
+    },
+    {
+      "epoch_id_a": "e28",
+      "epoch_id_b": "e41",
+      "time_separation_hours": 13.002,
+      "lambda_matched": false,
+      "delta_lambda_frac": 1.11631,
+      "label_plain": "Different wavelengths (4.32 and 1.23 µm), 13.0 hours apart; the moving object shifts 319 arcsec: brightness changes are expected",
+      "displacement_arcsec": 319.2,
+      "default": false
+    }
+  ],
+  "movers": [
+    {
+      "candidate_id": "sv-2026w012a-l1917-s010-c01",
+      "classification": "unmatched",
+      "label_plain": "Unexplained",
+      "quality_level": "low",
+      "rate_arcsec_per_hr": 24.576,
+      "track": [
+        {
+          "epoch_id": "e17",
+          "time_utc": "2026-01-03T23:04:38.417Z",
+          "mjd": 61043.9615557,
+          "ra_deg": 190.4048163,
+          "dec_deg": -5.5169482,
+          "x_grid": 94.527,
+          "y_grid": 91.182
+        },
+        {
+          "epoch_id": "e18",
+          "time_utc": "2026-01-03T23:04:38.417Z",
+          "mjd": 61043.9615557,
+          "ra_deg": 190.4045738,
+          "dec_deg": -5.516852,
+          "x_grid": 94.668,
+          "y_grid": 91.238
+        },
+        {
+          "epoch_id": "e19",
+          "time_utc": "2026-01-03T23:06:47.347Z",
+          "mjd": 61043.963048,
+          "ra_deg": 190.4053423,
+          "dec_deg": -5.5172311,
+          "x_grid": 94.22,
+          "y_grid": 91.016
+        },
+        {
+          "epoch_id": "e20",
+          "time_utc": "2026-01-03T23:06:47.348Z",
+          "mjd": 61043.963048,
+          "ra_deg": 190.4049504,
+          "dec_deg": -5.517723,
+          "x_grid": 94.449,
+          "y_grid": 90.728
+        },
+        {
+          "epoch_id": "e21",
+          "time_utc": "2026-01-03T23:08:56.279Z",
+          "mjd": 61043.9645403,
+          "ra_deg": 190.4055646,
+          "dec_deg": -5.5175536,
+          "x_grid": 94.091,
+          "y_grid": 90.828
+        },
+        {
+          "epoch_id": "e22",
+          "time_utc": "2026-01-03T23:08:56.279Z",
+          "mjd": 61043.9645403,
+          "ra_deg": 190.4050951,
+          "dec_deg": -5.517324,
+          "x_grid": 94.364,
+          "y_grid": 90.962
+        },
+        {
+          "epoch_id": "e23",
+          "time_utc": "2026-01-03T23:11:05.209Z",
+          "mjd": 61043.9660325,
+          "ra_deg": 190.4057295,
+          "dec_deg": -5.5176083,
+          "x_grid": 93.995,
+          "y_grid": 90.796
+        },
+        {
+          "epoch_id": "e24",
+          "time_utc": "2026-01-03T23:11:05.209Z",
+          "mjd": 61043.9660325,
+          "ra_deg": 190.4055887,
+          "dec_deg": -5.5176161,
+          "x_grid": 94.077,
+          "y_grid": 90.791
+        },
+        {
+          "epoch_id": "e25",
+          "time_utc": "2026-01-04T00:38:54.488Z",
+          "mjd": 61044.0270195,
+          "ra_deg": 190.4147542,
+          "dec_deg": -5.5211476,
+          "x_grid": 88.736,
+          "y_grid": 88.724
+        },
+        {
+          "epoch_id": "e27",
+          "time_utc": "2026-01-04T00:41:03.419Z",
+          "mjd": 61044.0285118,
+          "ra_deg": 190.4149543,
+          "dec_deg": -5.5214695,
+          "x_grid": 88.62,
+          "y_grid": 88.535
+        },
+        {
+          "epoch_id": "e28",
+          "time_utc": "2026-01-04T00:41:03.419Z",
+          "mjd": 61044.0285118,
+          "ra_deg": 190.4147258,
+          "dec_deg": -5.5217745,
+          "x_grid": 88.753,
+          "y_grid": 88.357
+        },
+        {
+          "epoch_id": "e29",
+          "time_utc": "2026-01-04T00:43:12.350Z",
+          "mjd": 61044.030004,
+          "ra_deg": 190.4153644,
+          "dec_deg": -5.5216284,
+          "x_grid": 88.381,
+          "y_grid": 88.442
+        },
+        {
+          "epoch_id": "e30",
+          "time_utc": "2026-01-04T00:43:12.350Z",
+          "mjd": 61044.030004,
+          "ra_deg": 190.4153532,
+          "dec_deg": -5.5218888,
+          "x_grid": 88.387,
+          "y_grid": 88.29
+        },
+        {
+          "epoch_id": "e31",
+          "time_utc": "2026-01-04T00:45:22.817Z",
+          "mjd": 61044.0315141,
+          "ra_deg": 190.4156233,
+          "dec_deg": -5.5218687,
+          "x_grid": 88.23,
+          "y_grid": 88.302
+        },
+        {
+          "epoch_id": "e32",
+          "time_utc": "2026-01-04T00:45:22.817Z",
+          "mjd": 61044.0315141,
+          "ra_deg": 190.4151945,
+          "dec_deg": -5.5220267,
+          "x_grid": 88.48,
+          "y_grid": 88.209
+        },
+        {
+          "epoch_id": "e33",
+          "time_utc": "2026-01-04T08:53:14.715Z",
+          "mjd": 61044.3703092,
+          "ra_deg": 190.4666334,
+          "dec_deg": -5.5440735,
+          "x_grid": 58.51,
+          "y_grid": 75.302
+        },
+        {
+          "epoch_id": "e35",
+          "time_utc": "2026-01-04T08:55:23.646Z",
+          "mjd": 61044.3718015,
+          "ra_deg": 190.4667995,
+          "dec_deg": -5.5442422,
+          "x_grid": 58.413,
+          "y_grid": 75.204
+        },
+        {
+          "epoch_id": "e36",
+          "time_utc": "2026-01-04T08:55:23.646Z",
+          "mjd": 61044.3718015,
+          "ra_deg": 190.466231,
+          "dec_deg": -5.5434271,
+          "x_grid": 58.745,
+          "y_grid": 75.681
+        },
+        {
+          "epoch_id": "e37",
+          "time_utc": "2026-01-04T08:57:34.111Z",
+          "mjd": 61044.3733115,
+          "ra_deg": 190.4669512,
+          "dec_deg": -5.5443343,
+          "x_grid": 58.325,
+          "y_grid": 75.15
+        },
+        {
+          "epoch_id": "e38",
+          "time_utc": "2026-01-04T08:57:34.112Z",
+          "mjd": 61044.3733115,
+          "ra_deg": 190.4673711,
+          "dec_deg": -5.5445403,
+          "x_grid": 58.08,
+          "y_grid": 75.029
+        },
+        {
+          "epoch_id": "e39",
+          "time_utc": "2026-01-04T08:59:43.042Z",
+          "mjd": 61044.3748037,
+          "ra_deg": 190.4673658,
+          "dec_deg": -5.5452843,
+          "x_grid": 58.083,
+          "y_grid": 74.594
+        },
+        {
+          "epoch_id": "e40",
+          "time_utc": "2026-01-04T08:59:43.043Z",
+          "mjd": 61044.3748037,
+          "ra_deg": 190.4672548,
+          "dec_deg": -5.5445803,
+          "x_grid": 58.148,
+          "y_grid": 75.006
+        },
+        {
+          "epoch_id": "e41",
+          "time_utc": "2026-01-04T13:41:09.909Z",
+          "mjd": 61044.5702536,
+          "ra_deg": 190.4965093,
+          "dec_deg": -5.5569454,
+          "x_grid": 41.105,
+          "y_grid": 67.766
+        },
+        {
+          "epoch_id": "e42",
+          "time_utc": "2026-01-04T13:41:09.909Z",
+          "mjd": 61044.5702536,
+          "ra_deg": 190.4966972,
+          "dec_deg": -5.5566467,
+          "x_grid": 40.995,
+          "y_grid": 67.941
+        }
+      ]
+    }
+  ]
+}
