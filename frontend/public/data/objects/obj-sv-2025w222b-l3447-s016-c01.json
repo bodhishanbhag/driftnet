@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "pipeline_version": "0.1.0+git.0f4cd51",
-  "build_run_id": "gh-50310653326-1",
+  "build_run_id": "gh-50405455199-1",
   "object_id": "obj-sv-2025w222b-l3447-s016-c01",
   "classification": "unmatched",
   "label_plain": "Unexplained",
@@ -1519,16 +1519,16 @@
     "definition": "Rule-based ranking score in [0, 1]: motion_consistency x snr x (1 - artifact_likelihood). It orders candidates for review. It is not a probability."
   },
   "anomaly": {
-    "score": 0.132,
-    "rank": 4317,
-    "n_ranked": 6174,
+    "score": 0.137,
+    "rank": 4185,
+    "n_ranked": 6257,
     "reason_plain": "Infrared colour (spectral slope -1.28) bluer than most objects we have tracked",
     "features": [
       {
         "name": "log_rate",
         "label": "motion rate",
         "value": 1.5987,
-        "median": 1.452,
+        "median": 1.4527,
         "z": 0.62
       },
       {
@@ -1542,8 +1542,8 @@
         "name": "abs_ecl_lat",
         "label": "distance from the ecliptic",
         "value": 1.6874,
-        "median": 1.9228,
-        "z": -0.16
+        "median": 1.9313,
+        "z": -0.17
       },
       {
         "name": "log_helio_au",
@@ -1556,8 +1556,8 @@
         "name": "colour",
         "label": "infrared colour (0.75-2.5 µm)",
         "value": -1.2836,
-        "median": -0.3612,
-        "z": -1.52
+        "median": -0.3616,
+        "z": -1.53
       }
     ],
     "method": "isolation_forest_v1",
