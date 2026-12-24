@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "pipeline_version": "0.1.0+git.527ec61",
-  "build_run_id": "gh-51362705160-1",
+  "build_run_id": "gh-51466485095-1",
   "object_id": "obj-sv-2025w361a-l0693-n026-c01",
   "classification": "unmatched",
   "label_plain": "Unexplained",
@@ -1521,9 +1521,9 @@
     "definition": "Rule-based ranking score in [0, 1]: motion_consistency x snr x (1 - artifact_likelihood). It orders candidates for review. It is not a probability."
   },
   "anomaly": {
-    "score": 0.127,
-    "rank": 4926,
-    "n_ranked": 6957,
+    "score": 0.13,
+    "rank": 4916,
+    "n_ranked": 6973,
     "reason_plain": "Infrared colour (spectral slope -1.48) bluer than most objects we have tracked",
     "features": [
       {
@@ -1537,14 +1537,14 @@
         "name": "cross_ecliptic",
         "label": "motion across the ecliptic",
         "value": 0.1512,
-        "median": 0.1422,
+        "median": 0.1423,
         "z": 0.06
       },
       {
         "name": "abs_ecl_lat",
         "label": "distance from the ecliptic",
         "value": 2.666,
-        "median": 2.0484,
+        "median": 2.051,
         "z": 0.41
       },
       {
@@ -1559,7 +1559,7 @@
         "label": "infrared colour (0.75-2.5 µm)",
         "value": -1.4849,
         "median": -0.361,
-        "z": -1.82
+        "z": -1.83
       }
     ],
     "method": "isolation_forest_v1",
