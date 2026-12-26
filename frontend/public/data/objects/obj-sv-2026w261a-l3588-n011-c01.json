@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
   "pipeline_version": "0.1.0+git.219df1f",
-  "build_run_id": "gh-51835751059-1",
+  "build_run_id": "gh-51864291950-1",
   "object_id": "obj-sv-2026w261a-l3588-n011-c01",
   "classification": "unmatched",
   "label_plain": "Unexplained",
@@ -755,9 +755,9 @@
     "definition": "Rule-based ranking score in [0, 1]: motion_consistency x snr x (1 - artifact_likelihood). It orders candidates for review. It is not a probability."
   },
   "anomaly": {
-    "score": 0.193,
-    "rank": 3669,
-    "n_ranked": 7020,
+    "score": 0.226,
+    "rank": 3380,
+    "n_ranked": 7050,
     "reason_plain": "About 1.4× closer to the Sun than the median of the objects we have tracked",
     "features": [
       {
@@ -771,28 +771,28 @@
         "name": "cross_ecliptic",
         "label": "motion across the ecliptic",
         "value": 0.1758,
-        "median": 0.1424,
+        "median": 0.1423,
         "z": 0.23
       },
       {
         "name": "abs_ecl_lat",
         "label": "distance from the ecliptic",
         "value": 0.9619,
-        "median": 2.0555,
-        "z": -0.72
+        "median": 2.0594,
+        "z": -0.73
       },
       {
         "name": "log_helio_au",
         "label": "distance from the Sun",
         "value": 0.247,
-        "median": 0.3914,
+        "median": 0.3916,
         "z": -1.57
       },
       {
         "name": "colour",
         "label": "infrared colour (0.75-2.5 µm)",
         "value": null,
-        "median": -0.361,
+        "median": -0.3608,
         "z": null
       }
     ],
